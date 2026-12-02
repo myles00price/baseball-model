@@ -1,5 +1,10 @@
 [
  {
+  "d": "2026-12-02",
+  "t": "NCAAM: TEAM AND CONFERENCE RECORD REASONS",
+  "x": "Qualifying spread and total cards can now show exactly why they are green: the model’s logged team or conference W-L-P, market direction, decisions and contributing version. Spread records count picks backing that team or conference; total records use the same Over/Under direction. A winning record needs at least four decisions, and small samples are labeled. The default requires the card’s exact model version and frozen config. An explicit all-version season option shows earlier-model context without calling it current-model performance. These are observed live-paper records, not predicted win chances or proven edges; forecasts are unchanged."
+ },
+ {
   "d": "2026-12-01",
   "t": "NCAAM v2.2: LEAGUE-AWARE RATINGS",
   "x": "College basketball ratings now measure team strength as conference level plus the team’s standing within its conference. The frozen v2.2 settings use earlier seasons only and mainly sharpen early-season and non-conference projections. The reviewed historical tests improved margin accuracy by about 0.8%; they do not establish a betting edge. Totals and home-court assumptions are unchanged. Earlier pregame captures remain immutable; later snapshots are retained separately. Historical records now reflect v2.2; existing live-paper results retain their originally captured model version. Reference research only; nothing texted."
